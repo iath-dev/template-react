@@ -1,9 +1,6 @@
 node_modules
 dist
 build
-coverage
 .env
-.vscode
 *.json
 *.md
-*.svg
